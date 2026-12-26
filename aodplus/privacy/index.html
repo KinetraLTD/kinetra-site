@@ -28,7 +28,7 @@
 
   <main class="wrap doc">
 <section id="en" lang="en"><div class="markdown-heading"><h1 class="heading-element">AOD+ — Privacy Policy</h1><a id="aod--privacy-policy" class="anchor" aria-label="Permalink: AOD+ — Privacy Policy" href="#aod--privacy-policy"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><em>Last updated: 21 December 2026</em></p>
+<p><em>Last updated: 25 December 2026</em></p>
 <p>AOD+ ("the app") is an always-on display for Android by Kinetra, published on Google Play by
 <strong>Alterflow Ltd</strong>, trading as Kinetra, a company registered in England and Wales (no. 12978556), 41 Devonshire Street, London W1G 7AJ, United Kingdom ("we", "us"), the data controller for the data described in section 4. Contact: <a href="mailto:a.dadamo@kinetra.uk">a.dadamo@kinetra.uk</a></p>
 <div class="markdown-heading"><h2 class="heading-element">1. In short</h2><a id="1-in-short" class="anchor" aria-label="Permalink: 1. In short" href="#1-in-short"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
@@ -46,7 +46,7 @@ reports, no advertising identifiers.</li>
 <strong>Nothing is sold or shared</strong>, because we don't have it.</li>
 <li>
 <strong>You are in control</strong>: every permission can be revoked in Android's settings, and uninstalling the
-app removes everything it stored.</li>
+app removes everything it stored on the phone.</li>
 </ul>
 <div class="markdown-heading"><h2 class="heading-element">2. What the app accesses, and why</h2><a id="2-what-the-app-accesses-and-why" class="anchor" aria-label="Permalink: 2. What the app accesses, and why" href="#2-what-the-app-accesses-and-why"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Android shows you each of these before you grant it. AOD+ uses each one only for the purpose below.</p>
@@ -68,8 +68,8 @@ app removes everything it stored.</li>
 <tr>
 <td>
 <strong>Calendar, read only</strong> (<code>READ_CALENDAR</code>)</td>
-<td>To show your next events: title, start and end time, all-day flag, colour, whether you declined it.</td>
-<td>It cannot create, change or delete events. Nothing is stored or transmitted.</td>
+<td>To show your next events: title, place, start and end time, all-day flag, colour, whether you declined it; the description, only to find the link of a video call for the "Join" button; your calendars' names and accounts, to let you choose which ones to show.</td>
+<td>It cannot create, change or delete events. No event is stored or transmitted. The video call opens in its own app or in your browser, only when you tap "Join".</td>
 </tr>
 <tr>
 <td>
@@ -123,15 +123,17 @@ app removes everything it stored.</li>
 </table>
 <p>If you add the AOD+ widget, it shows your next events and latest notifications on the home screen (or on
 the lock screen, where the phone allows it), with the same per-app choices as the always-on screen and, on
-the lock screen, the same hidden previews. Android passes what the widget shows to the app that draws your
-home screen, on the phone, as it does for every widget. AOD+ does not store it.</p>
+the lock screen, the same hidden previews, unless you choose otherwise in that widget's settings. Android
+passes what the widget shows to the app that draws your home screen, on the phone, as it does for every
+widget. AOD+ does not store it.</p>
 <p>AOD+ also reads a few system settings so it behaves like the rest of the phone: whether the lock screen
 hides sensitive notification content, the screen brightness, the auto-lock delay, and (on Samsung phones)
 whether Samsung's own always-on display is on. These values are used on the spot and not stored.</p>
 <div class="markdown-heading"><h2 class="heading-element">3. What is stored, and where</h2><a id="3-what-is-stored-and-where" class="anchor" aria-label="Permalink: 3. What is stored, and where" href="#3-what-is-stored-and-where"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Only on your phone, in the app's private storage, which other apps cannot read:</p>
 <ul>
-<li>your settings (for example brightness, active hours, clock style, presets);</li>
+<li>your settings (for example brightness, active hours, clock style, presets, and which calendars you left
+out, kept as a code that doesn't show their name or account);</li>
 <li>your per-app choices, stored with the app's package name (for example "com.example.mail: always on top");</li>
 <li>technical state: the time of your last unlock (to know which notifications are new), when the free
 trial started, whether a subscription is active and when that was last checked, which settings sections you folded, on how
@@ -142,8 +144,15 @@ us (see section 4);</li>
 <li>Google Play's billing library may keep its own usage statistics on the device. Since AOD+ has no
 internet permission, they cannot be sent.</li>
 </ul>
-<p>No notification or calendar content is ever stored. App data is excluded from Android backups and device
-transfers. Clearing the app's data or uninstalling it deletes all of the above.</p>
+<p>No notification or calendar content is ever stored. Clearing the app's data or uninstalling it deletes all
+of the above from the phone.</p>
+<p><strong>Your phone's backup.</strong> If you have Android's own backup on, Android includes your AOD+ settings in it, so
+that a new phone, or the app installed again, starts the way you left it: the settings, the per-app choices
+and the widgets' settings, when the free trial started and when the rating card was last offered. Never
+notifications, events, or the rest of the technical state above. This happens only when the backup is
+end-to-end encrypted with your screen lock, so that not even Google can read it, or when you copy your data
+directly from one phone to another. The backup belongs to your Google account: we have no access to it, and you
+can turn it off or delete it in Android's settings.</p>
 <div class="markdown-heading"><h2 class="heading-element">4. What we receive</h2><a id="4-what-we-receive" class="anchor" aria-label="Permalink: 4. What we receive" href="#4-what-we-receive"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p><strong>From the app: nothing.</strong> We have no way to see how you use AOD+ or what it shows.</p>
 <p><strong>If you write to us</strong> (for example with <em>Support → Write</em> in the app, which opens your own email app):
@@ -176,8 +185,9 @@ for sensitive content; you choose which apps show their full text, which stay hi
 with face or fingerprint, and which don't appear at all. Please check that showing work notifications on
 an always-on screen is allowed by your employer's policies.</p>
 <div class="markdown-heading"><h2 class="heading-element">8. Security</h2><a id="8-security" class="anchor" aria-label="Permalink: 8. Security" href="#8-security"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p>Data stays in the app's private storage, protected by Android's app sandbox and your device encryption.
-Nothing is transmitted, so nothing can be intercepted on the way.</p>
+<p>Data stays in the app's private storage, protected by Android's app sandbox and your device encryption. The
+app transmits nothing, so nothing can be intercepted on the way; the copy of your settings in your phone's
+backup is made by Android and end-to-end encrypted (section 3).</p>
 <div class="markdown-heading"><h2 class="heading-element">9. Children</h2><a id="9-children" class="anchor" aria-label="Permalink: 9. Children" href="#9-children"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>AOD+ is not directed at children under 13 (or the minimum age in your country) and collects no data from
 anyone.</p>
@@ -197,7 +207,7 @@ clear notice in the app first.</p>
 <hr>
 </section>
 <section id="it" lang="it"><div class="markdown-heading"><h1 class="heading-element">AOD+ — Informativa sulla privacy</h1><a id="aod--informativa-sulla-privacy" class="anchor" aria-label="Permalink: AOD+ — Informativa sulla privacy" href="#aod--informativa-sulla-privacy"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><em>Ultimo aggiornamento: 11 dicembre 2026</em></p>
+<p><em>Ultimo aggiornamento: 25 dicembre 2026</em></p>
 <p>AOD+ («l'app») è un always-on display per Android di Kinetra, pubblicato su Google Play da
 <strong>Alterflow Ltd</strong>, che opera con il marchio Kinetra, società registrata in Inghilterra e Galles (n. 12978556), 41 Devonshire Street, Londra W1G 7AJ, Regno Unito («noi»), titolare del trattamento dei dati descritti al punto 4. Contatti: <a href="mailto:a.dadamo@kinetra.uk">a.dadamo@kinetra.uk</a></p>
 <div class="markdown-heading"><h2 class="heading-element">1. In breve</h2><a id="1-in-breve" class="anchor" aria-label="Permalink: 1. In breve" href="#1-in-breve"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
@@ -215,7 +225,7 @@ segnalazioni di crash o identificativi pubblicitari.</li>
 <strong>Niente viene venduto o condiviso</strong>, perché non l'abbiamo.</li>
 <li>
 <strong>Decidi tu</strong>: ogni permesso si può revocare dalle impostazioni di Android, e disinstallando l'app si
-cancella tutto ciò che ha salvato.</li>
+cancella tutto ciò che ha salvato sul telefono.</li>
 </ul>
 <div class="markdown-heading"><h2 class="heading-element">2. A cosa accede l'app, e perché</h2><a id="2-a-cosa-accede-lapp-e-perché" class="anchor" aria-label="Permalink: 2. A cosa accede l'app, e perché" href="#2-a-cosa-accede-lapp-e-perché"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Android te li mostra uno per uno prima che tu li conceda. AOD+ usa ciascuno solo per lo scopo indicato.</p>
@@ -237,8 +247,8 @@ cancella tutto ciò che ha salvato.</li>
 <tr>
 <td>
 <strong>Calendario, in sola lettura</strong> (<code>READ_CALENDAR</code>)</td>
-<td>Mostrare i prossimi eventi: titolo, inizio e fine, giornata intera, colore, se lo hai rifiutato.</td>
-<td>Non può creare, modificare o cancellare eventi. Niente viene salvato o trasmesso.</td>
+<td>Mostrare i prossimi eventi: titolo, luogo, inizio e fine, giornata intera, colore, se lo hai rifiutato; la descrizione, solo per trovare il link di una videochiamata per il tasto «Partecipa»; nomi e account dei tuoi calendari, per farti scegliere quali mostrare.</td>
+<td>Non può creare, modificare o cancellare eventi. Nessun evento viene salvato o trasmesso. La videochiamata si apre nella sua app o nel browser, solo quando tocchi «Partecipa».</td>
 </tr>
 <tr>
 <td>
@@ -290,6 +300,11 @@ cancella tutto ciò che ha salvato.</li>
 </tr>
 </tbody>
 </table>
+<p>Se aggiungi il widget di AOD+, mostra i prossimi eventi e le ultime notifiche nella schermata Home (o nella
+schermata di blocco, dove il telefono lo permette), con le stesse scelte per app dell'always-on display e,
+nella schermata di blocco, le stesse anteprime nascoste, salvo scelte diverse nelle impostazioni di quel
+widget. Android passa ciò che il widget mostra all'app che disegna la schermata Home, sul telefono, come fa
+per ogni widget. AOD+ non lo salva.</p>
 <p>AOD+ legge anche alcune impostazioni di sistema per comportarsi come il resto del telefono: se la
 schermata di blocco nasconde i contenuti sensibili delle notifiche, la luminosità dello schermo, il ritardo
 del blocco automatico e (sui telefoni Samsung) se l'always-on display di Samsung è acceso. Questi valori si
@@ -297,11 +312,12 @@ usano al momento e non vengono salvati.</p>
 <div class="markdown-heading"><h2 class="heading-element">3. Cosa viene salvato, e dove</h2><a id="3-cosa-viene-salvato-e-dove" class="anchor" aria-label="Permalink: 3. Cosa viene salvato, e dove" href="#3-cosa-viene-salvato-e-dove"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Solo sul telefono, nella memoria privata dell'app, che le altre app non possono leggere:</p>
 <ul>
-<li>le impostazioni (per esempio luminosità, orari di attività, stile dell'orologio, preset);</li>
+<li>le impostazioni (per esempio luminosità, orari di attività, stile dell'orologio, preset, e quali calendari
+hai escluso, salvati come un codice che non ne rivela nome né account);</li>
 <li>le scelte per app, salvate con il nome di pacchetto dell'app (per esempio «com.example.mail: sempre in
 alto»);</li>
-<li>lo stato tecnico: l'ora dell'ultimo sblocco (per capire quali notifiche sono nuove), se c'è un
-abbonamento attivo e quando è stato controllato, quali sezioni delle impostazioni hai chiuso, in quanti
+<li>lo stato tecnico: l'ora dell'ultimo sblocco (per capire quali notifiche sono nuove), quando è
+iniziata la prova gratuita, se c'è un abbonamento attivo e quando è stato controllato, quali sezioni delle impostazioni hai chiuso, in quanti
 giorni è comparso lo schermo sempre acceso e quando è stata proposta l'ultima volta la scheda di
 valutazione di Google Play;</li>
 <li>un breve promemoria dell'ultimo crash dell'app, se c'è stato: il tipo di errore e il punto del codice
@@ -310,9 +326,15 @@ un'email che ci scrivi (vedi il punto 4);</li>
 <li>la libreria di pagamento di Google Play può tenere sul dispositivo proprie statistiche d'uso. Dato che
 AOD+ non ha il permesso internet, non possono essere inviate.</li>
 </ul>
-<p>Il contenuto di notifiche ed eventi non viene mai salvato. I dati dell'app sono esclusi dai backup e dai
-trasferimenti tra dispositivi di Android. Cancellando i dati dell'app o disinstallandola si elimina tutto
-quanto sopra.</p>
+<p>Il contenuto di notifiche ed eventi non viene mai salvato. Cancellando i dati dell'app o disinstallandola si
+elimina dal telefono tutto quanto sopra.</p>
+<p><strong>Il backup del telefono.</strong> Se hai attivato il backup di Android, Android vi include le impostazioni di AOD+,
+così un telefono nuovo, o l'app reinstallata, riparte come l'avevi lasciata: le impostazioni, le scelte per
+app e le impostazioni dei widget, quando è iniziata la prova gratuita e quando è stata proposta l'ultima volta
+la scheda di valutazione. Mai le notifiche, gli eventi o il resto dello stato tecnico qui sopra. Succede solo
+quando il backup è cifrato end-to-end con il tuo blocco schermo, così che nemmeno Google possa leggerlo, o
+quando copi i dati direttamente da un telefono all'altro. Il backup appartiene al tuo account Google: noi non vi
+abbiamo accesso, e puoi disattivarlo o eliminarlo dalle impostazioni di Android.</p>
 <div class="markdown-heading"><h2 class="heading-element">4. Cosa riceviamo</h2><a id="4-cosa-riceviamo" class="anchor" aria-label="Permalink: 4. Cosa riceviamo" href="#4-cosa-riceviamo"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p><strong>Dall'app: niente.</strong> Non abbiamo modo di sapere come usi AOD+ o cosa mostra.</p>
 <p><strong>Se ci scrivi</strong> (per esempio con <em>Assistenza → Scrivi</em> nell'app, che apre la tua app di posta): riceviamo
@@ -330,8 +352,8 @@ installazioni e vendite, numero d'ordine, prodotto, prezzo, paese e data degli a
 rimborsi) e, se hai accettato di condividere la diagnostica con Google, statistiche su crash e prestazioni
 raccolte da Android. Li produce Google, non AOD+, e non li usiamo per identificarti.</p>
 <div class="markdown-heading"><h2 class="heading-element">5. Google Play e pagamenti</h2><a id="5-google-play-e-pagamenti" class="anchor" aria-label="Permalink: 5. Google Play e pagamenti" href="#5-google-play-e-pagamenti"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p>L'abbonamento e la prova gratuita sono venduti e gestiti da Google Play: pagamento, rinnovi, disdetta e
-rimborsi seguono i termini di Google e la <a href="https://policies.google.com/privacy" rel="nofollow">Norma sulla privacy di Google</a>.
+<p>La prova gratuita è dell'app ed è contata solo sul tuo telefono. L'abbonamento è venduto e gestito da Google
+Play: pagamento, rinnovi, disdetta e rimborsi seguono i termini di Google e la <a href="https://policies.google.com/privacy" rel="nofollow">Norma sulla privacy di Google</a>.
 Google agisce come titolare autonomo dei dati che tratta. AOD+ chiede soltanto all'app Google Play del tuo
 telefono se l'abbonamento è attivo.</p>
 <p>Dopo qualche giorno d'uso AOD+ può chiedere a Google Play di mostrare la sua scheda di valutazione. Il voto
@@ -347,7 +369,8 @@ nascoste finché non confermi con viso o impronta e quali non compaiono affatto.
 notifiche di lavoro su un always-on display sia consentito dalle regole del tuo datore di lavoro.</p>
 <div class="markdown-heading"><h2 class="heading-element">8. Sicurezza</h2><a id="8-sicurezza" class="anchor" aria-label="Permalink: 8. Sicurezza" href="#8-sicurezza"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>I dati restano nella memoria privata dell'app, protetti dall'isolamento delle app di Android e dalla
-crittografia del dispositivo. Niente viene trasmesso, quindi niente può essere intercettato.</p>
+crittografia del dispositivo. L'app non trasmette niente, quindi niente può essere intercettato; la copia delle
+impostazioni nel backup del telefono la fa Android ed è cifrata end-to-end (punto 3).</p>
 <div class="markdown-heading"><h2 class="heading-element">9. Minori</h2><a id="9-minori" class="anchor" aria-label="Permalink: 9. Minori" href="#9-minori"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>AOD+ non è rivolta a minori di 13 anni (o dell'età minima prevista nel tuo paese) e non raccoglie dati di
 nessuno.</p>
